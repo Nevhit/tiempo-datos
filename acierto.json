@@ -1,0 +1,144 @@
+{
+  "huetor-vega": {
+    "estacion": "Granada-Cartuja",
+    "desde": "2026-10-02",
+    "hasta": "2026-12-27",
+    "dias": 86,
+    "modelos": [
+      {
+        "id": "icon_seamless",
+        "errorMax": 2.13,
+        "errorMin": 0.89,
+        "error": 1.51,
+        "aciertoLluvia": 0.88
+      },
+      {
+        "id": "ecmwf_aifs025_single",
+        "errorMax": 2.19,
+        "errorMin": 0.88,
+        "error": 1.53,
+        "aciertoLluvia": 0.8
+      },
+      {
+        "id": "meteofrance_seamless",
+        "errorMax": 2.51,
+        "errorMin": 0.78,
+        "error": 1.64,
+        "aciertoLluvia": 0.81
+      },
+      {
+        "id": "ecmwf_ifs",
+        "errorMax": 2.43,
+        "errorMin": 1.1,
+        "error": 1.76,
+        "aciertoLluvia": 0.85
+      },
+      {
+        "id": "ukmo_seamless",
+        "errorMax": 2.94,
+        "errorMin": 0.7,
+        "error": 1.82,
+        "aciertoLluvia": 0.85
+      },
+      {
+        "id": "gem_seamless",
+        "errorMax": 2.61,
+        "errorMin": 1.26,
+        "error": 1.93,
+        "aciertoLluvia": 0.86
+      },
+      {
+        "id": "ncep_aigfs025",
+        "errorMax": 2.68,
+        "errorMin": 1.99,
+        "error": 2.34,
+        "aciertoLluvia": 0.84
+      },
+      {
+        "id": "gfs_seamless",
+        "errorMax": 2.3,
+        "errorMin": 2.59,
+        "error": 2.44,
+        "aciertoLluvia": 0.84
+      },
+      {
+        "id": "jma_seamless",
+        "errorMax": 2.81,
+        "errorMin": 3.05,
+        "error": 2.93,
+        "aciertoLluvia": 0.85
+      }
+    ]
+  },
+  "motril": {
+    "estacion": "Motril puerto",
+    "desde": "2026-10-02",
+    "hasta": "2026-12-27",
+    "dias": 85,
+    "modelos": [
+      {
+        "id": "ecmwf_ifs",
+        "errorMax": 1.32,
+        "errorMin": 1.05,
+        "error": 1.19,
+        "aciertoLluvia": 0.91
+      },
+      {
+        "id": "meteofrance_seamless",
+        "errorMax": 1.56,
+        "errorMin": 1.1,
+        "error": 1.33,
+        "aciertoLluvia": 0.89
+      },
+      {
+        "id": "icon_seamless",
+        "errorMax": 1.01,
+        "errorMin": 1.85,
+        "error": 1.43,
+        "aciertoLluvia": 0.91
+      },
+      {
+        "id": "ncep_aigfs025",
+        "errorMax": 1.24,
+        "errorMin": 1.74,
+        "error": 1.49,
+        "aciertoLluvia": 0.91
+      },
+      {
+        "id": "ukmo_seamless",
+        "errorMax": 1.67,
+        "errorMin": 1.57,
+        "error": 1.62,
+        "aciertoLluvia": 0.92
+      },
+      {
+        "id": "gem_seamless",
+        "errorMax": 1.26,
+        "errorMin": 2.42,
+        "error": 1.84,
+        "aciertoLluvia": 0.92
+      },
+      {
+        "id": "gfs_seamless",
+        "errorMax": 1.76,
+        "errorMin": 2.46,
+        "error": 2.11,
+        "aciertoLluvia": 0.92
+      },
+      {
+        "id": "ecmwf_aifs025_single",
+        "errorMax": 2.54,
+        "errorMin": 2.32,
+        "error": 2.43,
+        "aciertoLluvia": 0.88
+      },
+      {
+        "id": "jma_seamless",
+        "errorMax": 2.36,
+        "errorMin": 3.65,
+        "error": 3.01,
+        "aciertoLluvia": 0.89
+      }
+    ]
+  }
+}
